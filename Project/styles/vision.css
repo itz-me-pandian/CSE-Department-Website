@@ -1,0 +1,210 @@
+/* -------- Theme Variables -------- */
+:root 
+{
+  --bg: #ffffff;
+  --text: #0b1220;
+  --card: #f6f9fc;
+  --accent: #0b66d4;
+}
+
+[data-theme="dark"] 
+{
+  --bg: #071022;
+  --text: #e6eef8;
+  --card: #111b33;
+  --accent: #4da3ff;
+}
+
+/* -------- Reset & Base -------- */
+* 
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body 
+{
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* -------- Container -------- */
+.container 
+{
+  width: min(1100px, 94%);
+  margin: 1rem auto;
+  padding: 1rem;
+}
+
+/* -------- Card Style -------- */
+.card 
+{
+  background: var(--card);
+  padding: 1.2rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+
+  /* Animation for fade-in */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.6s ease forwards;
+}
+
+/* Card hover effect */
+.card:hover 
+{
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* Mission Section Styling */
+.card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: var(--accent, #0077cc);
+  position: relative;
+}
+
+.card h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--accent, #0077cc);
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.card ol {
+  counter-reset: mission-counter;
+  list-style: none;
+  padding-left: 0;
+}
+
+.card ol li,p {
+  counter-increment: mission-counter;
+  margin: 0.8rem 0;
+  padding: 0.8rem 1rem;
+  background: var(--bg);
+  border-left: 6px solid var(--accent, #0077cc);
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, background 0.3s ease;
+  position: relative;
+}
+
+/* -------- Header -------- */
+.site-header 
+{
+  background: var(--card);
+  padding: 0.6rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.header-inner 
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* -------- Navigation -------- */
+.nav-list 
+{
+  display: flex;
+  gap: 0.6rem;
+  list-style: none;
+}
+
+.nav-list a 
+{
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-list a:hover 
+{
+  background: rgba(11, 102, 212, 0.08);
+  color: var(--accent);
+}
+
+.nav-list a.active 
+{
+  background: var(--accent);
+  color: #fff;
+}
+
+.nav-toggle 
+{
+  display: none;
+}
+
+/* -------- Header Actions -------- */
+.header-actions button 
+{
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.logo
+{
+  border-radius: 20px;
+  width:100px;
+}
+
+/* -------- Responsive Navigation -------- */
+@media (max-width: 900px) 
+{
+  .nav-list 
+  {
+    display: none;
+    position: absolute;
+    right: 10px;
+    top: 70px;
+    background: var(--card);
+    flex-direction: column;
+    padding: 0.6rem;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  }
+
+  .nav-list.show 
+  {
+    display: flex;
+  }
+
+  .nav-toggle 
+  {
+    display: inline-block;
+  }
+}
+
+/* -------- Animations -------- */
+@keyframes fadeUp 
+{
+  from 
+  {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to 
+  {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

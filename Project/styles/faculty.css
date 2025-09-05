@@ -1,0 +1,227 @@
+/* ==============================
+   THEME VARIABLES
+   ============================== */
+:root {
+  --bg: #ffffff;
+  --text: #0b1220;
+  --card: #f6f9fc;
+  --accent: #0b66d4;
+}
+
+[data-theme="dark"] {
+  --bg: #071022;
+  --text: #e6eef8;
+  --card: #0d1528;
+  --accent: #4da3ff;
+}
+
+/* ==============================
+   GLOBAL RESET & BASE
+   ============================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 94%);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* ==============================
+   HEADER + NAV
+   ============================== */
+.site-header {
+  background: var(--card);
+  padding: 0.8rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-inner img {
+  height: 50px;
+}
+
+.nav-list {
+  display: flex;
+  gap: 1rem;
+  list-style: none; /* remove the dots */
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-list a:hover {
+  color: var(--accent);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* ==============================
+   SEARCH + FILTER
+   ============================== */
+.search {
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 10px;
+  background: var(--card);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.controls {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+
+.controls input,
+.controls select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* ==============================
+   FACULTY GRID + CARD
+   ============================== */
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.faculty-card {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(11, 102, 212, 0.04);
+  transition: transform 0.2s;
+}
+
+.faculty-card:hover {
+  transform: translateY(-4px);
+}
+
+.faculty-card img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  margin-bottom: 0.6rem;
+}
+
+/* ==============================
+   MODAL (Faculty Profile)
+   ============================== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal[aria-hidden="false"] {
+  display: flex;
+}
+
+.modal-shell {
+  background: var(--bg);
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: min(800px, 96%);
+  max-height: 90vh;
+  overflow: auto;
+  position: relative;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.modal-close {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--text); /* ensure visible in dark mode */
+  line-height: 1;
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+.site-footer {
+  margin-top: 2rem;
+  padding: 1.2rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* ==============================
+   RESPONSIVE
+   ============================== */
+@media (max-width: 900px) {
+  .faculty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-list {
+    display: none;
+    position: absolute;
+    right: 10px;
+    top: 70px;
+    background: var(--card);
+    flex-direction: column;
+    padding: 0.6rem;
+    border-radius: 8px;
+  }
+
+  .nav-list.show {
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 480px) {
+  .faculty-grid {
+    grid-template-columns: 1fr;
+  }
+}

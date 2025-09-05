@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Courses — SSN CSE</title>
+  <link rel="stylesheet" href="../styles/courses.css" />
+  <script defer src="../scripts/courses.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../images/logo.jpg" alt="logo" class="logo" />
+        
+      </a>
+      <nav>
+        <button class="nav-toggle" aria-controls="nav-courses">☰</button>
+        <ul id="nav-courses" class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="courses.html" class="active">Courses</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="courses-theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <h1 class="page-title">Courses Offered</h1>
+
+    <!-- UG -->
+    <section class="card">
+      <h2>Bachelor of Engineering (B.E.)</h2>
+      <p>4-year curriculum with core, electives, labs, and industrial training.</p>
+      <button class="details-btn" data-target="ug-details">View Details</button>
+      <div id="ug-details" class="course-details">
+        <ul>
+          <li>Core Computer Science subjects</li>
+          <li>Professional Electives and Open Electives</li>
+          <li>Industry Internship (Final year)</li>
+          <li>Capstone Project</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PG -->
+    <section class="card">
+      <h2>Master of Engineering (M.E./M.Tech)</h2>
+      <p>Postgraduate program with thesis/project options and research components.</p>
+      <button class="details-btn" data-target="pg-details">View Details</button>
+      <div id="pg-details" class="course-details">
+        <ul>
+          <li>Advanced specialization in AI, Data Science, Networks</li>
+          <li>Research-focused curriculum</li>
+          <li>Thesis and publications encouraged</li>
+          <li>Collaboration with industry & academia</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Integrated -->
+    <section class="card">
+      <h2>Integrated M.Tech (5-year)</h2>
+      <p>Dual degree program: B.E. + M.Tech with advanced topics and projects.</p>
+      <button class="details-btn" data-target="int-details">View Details</button>
+      <div id="int-details" class="course-details">
+        <ul>
+          <li>Combined UG + PG in a single track</li>
+          <li>Stronger research orientation</li>
+          <li>Flexibility to choose specializations early</li>
+          <li>Industry projects and placements</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer container">
+    <div>© <span id="year-courses"></span> SSN CSE</div>
+  </footer>
+</body>
+</html>

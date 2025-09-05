@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — SSN CSE</title>
+  <link rel="stylesheet" href="../styles/about.css" />
+  <script defer src="../scripts/about.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../images/logo.jpg" alt="SSN logo" class="logo"/>
+        <span class="dept">SSN CSE</span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-about">☰</button>
+        <ul id="nav-about" class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <!-- <li><a href="vision.html">Vision</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="contact.html">Contact</a></li> -->
+        </ul>
+      </nav>
+      <div class="header-actions"><button id="about-theme-btn">🌙</button></div>
+    </div>
+  </header>
+
+  <!-- Top dotted border with back link 
+  <div class="top-bar">
+    <a href="../index.html" class="back-link">← Back to Home</a>
+  </div> -->
+
+  <main class="container">
+    <!-- About section -->
+    <section class="about-hero card">
+      <h1>About the Department</h1>
+      <p>The Department of Computer Science & Engineering at SSN was established in 1996. 
+      We offer high-quality education, research opportunities, and industry collaborations.</p>
+    </section>
+
+    <!-- Programs -->
+    <section class="programs grid">
+      <article class="card program-card" data-prog="ug">
+        <h2>Undergraduate (B.E.)</h2>
+        <p>Click to view Program Outcomes and Objectives.</p>
+      </article>
+      <article class="card program-card" data-prog="pg">
+        <h2>Postgraduate (M.E/M.Tech)</h2>
+        <p>Click to view Program Outcomes and Objectives.</p>
+      </article>
+      <article class="card program-card" data-prog="integrated">
+        <h2>Integrated M.Tech</h2>
+        <p>Click to view Program Outcomes and Objectives.</p>
+      </article>
+    </section>
+
+    <!-- Dynamic Content -->
+    <section id="program-details" class="card hidden">
+      <h2 id="prog-title"></h2>
+      <div id="prog-content"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Contact Us</h4>
+        <address>
+          Department of CSE, SSN<br />
+          Kalavakkam, Tamil Nadu
+        </address>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="courses.html">Courses</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      © <span id="year-about"></span> SSN CSE | All Rights Reserved
+    </div>
+  </footer>
+</body>
+</html>

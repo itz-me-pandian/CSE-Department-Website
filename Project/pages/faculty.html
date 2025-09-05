@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Faculty — SSN CSE</title>
+  <link rel="stylesheet" href="../styles/faculty.css" />
+  <script defer src="../scripts/faculty.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html"><img src="../images/logo.jpg" alt="logo" class="logo"/><span></span></a>
+      <nav>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-fac">☰</button>
+        <ul id="nav-fac" class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions"><button id="faculty-theme">🌙</button></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search card" aria-labelledby="search-heading">
+      <h1 id="search-heading">Faculty Directory</h1>
+      <p>Use search to find faculty by name, designation or domain.</p>
+      <div class="controls">
+        <input id="faculty-search" type="search" placeholder="Search faculty..." aria-label="Search faculty" />
+        <select id="filter-designation" aria-label="Filter by designation">
+          <option value="">All designations</option>
+          <option value="Professor">Professor</option>
+          <option value="Associate Professor">Associate Professor</option>
+          <option value="Assistant Professor">Assistant Professor</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="faculty-list" class="faculty-grid" aria-live="polite">
+      <!-- JS will populate faculty cards here -->
+    </section>
+  </main>
+
+  <!-- Profile modal -->
+  <div id="profile-modal" class="modal" aria-hidden="true">
+    <div class="modal-shell" role="dialog" aria-modal="true" aria-label="Faculty profile">
+      <button id="modal-close" class="modal-close" aria-label="Close profile">&times;</button>
+      <div id="profile-content"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer container">
+    <div>© <span id="year-faculty"></span> SSN CSE</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — SSN CSE</title>
+  <link rel="stylesheet" href="../styles/contact.css" />
+  <script defer src="../scripts/contact.js"></script>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../images/logo.jpg" alt="logo" class="logo" />
+      </a>
+
+      <nav>
+        <button class="nav-toggle" aria-controls="nav-contact">☰</button>
+        <ul id="nav-contact" class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="contact-theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="container">
+    <h1 class="page-title">Contact Us</h1>
+
+    <!-- Department Office -->
+    <section class="card fade-in">
+      <h2>Department Office</h2>
+      <address>
+        Department of CSE, SSN College of Engineering <br />
+        Rajiv Gandhi Salai, Kalavakkam, Chennai — 603110 <br />
+        <a href="tel:+914427469700">+91-44-27469700</a> <br />
+        <a href="mailto:cse@ssn.edu.in">cse@ssn.edu.in</a>
+      </address>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="card fade-in">
+      <h2>Send a Message</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <div id="form-msg" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- Location -->
+    <section class="card fade-in map">
+      <h2>Location</h2>
+      <iframe 
+        title="SSN location"
+        src="https://maps.app.goo.gl/YSj9AYFrWjhDUZtT9"
+        style="width:100%;height:300px;border:0;"
+        loading="lazy">
+      </iframe>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year-contact"></span> SSN CSE — All Rights Reserved</p>
+    </div>
+  </footer>
+</body>
+</html>

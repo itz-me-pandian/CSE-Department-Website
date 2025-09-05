@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Placements & Alumni Connect — SSN CSE</title>
+  <link rel="stylesheet" href="../styles/placements.css" />
+  <script defer src="../scripts/placements.js"></script>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../images/logo.jpg" alt="logo" class="logo"/>
+        <span>SSN CSE</span>
+      </a>
+      <nav>
+        <button class="nav-toggle" aria-controls="nav-pla">☰</button>
+        <ul id="nav-pla" class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="placements.html" class="active">Placements</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="placements-theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="container">
+    <h1>Placements</h1>
+
+    <!-- Placement statistics card -->
+    <section class="card stats" aria-labelledby="stats-heading">
+      <h2 id="stats-heading">Placement Statistics For Batch 2021 - 2025</h2>
+      <div class="stat-grid">
+        <div class="stat">
+          <h3 id="avg-sal">—</h3>
+          <p>Average Salary</p>
+        </div>
+        <div class="stat">
+          <h3 id="med-sal">—</h3>
+          <p>Median Salary</p>
+        </div>
+        <div class="stat">
+          <h3 id="high-sal">—</h3>
+          <p>Highest Salary</p>
+        </div>
+        <div class="stat">
+          <h3 id="placed">—</h3>
+          <p>Placed Students</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alumni highlights -->
+    <section class="card alumni">
+      <h2>Alumni Success</h2>
+      <div class="alumni-list">
+        <article>
+          <h3>Alumnus A</h3>
+          <p>Product Lead @ Company X</p>
+          <div class="alumni-links">
+            <a href="mailto:alumnusA@example.com">📧 Email</a>
+            <a href="https://linkedin.com/in/alumnusA" target="_blank">🔗 LinkedIn</a>
+          </div>
+        </article>
+        <article>
+          <h3>Alumnus B</h3>
+          <p>Startup Founder — Raised Series A</p>
+          <div class="alumni-links">
+            <a href="mailto:alumnusB@example.com">📧 Email</a>
+            <a href="https://linkedin.com/in/alumnusB" target="_blank">🔗 LinkedIn</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Alumni connect form -->
+    <section class="card connect">
+      <h2>Connect with Alumni</h2>
+      <form id="connect-form">
+        <label>
+          Your Name
+          <input type="text" id="name" required />
+        </label>
+        <label>
+          Your Email
+          <input type="email" id="email" required />
+        </label>
+        <label>
+          Message
+          <textarea id="message" rows="4" required></textarea>
+        </label>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="form-status"></p>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer container">
+    <div>© <span id="year-placements"></span> SSN CSE</div>
+  </footer>
+</body>
+</html>
